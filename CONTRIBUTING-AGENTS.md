@@ -25,25 +25,6 @@ those two files valid for an agent that only has `node_modules/@dolphin278/vjuga
 When editing this repository, the source of truth is `src/<Module>.ts` (and
 `src/schema/<Module>.ts`), not the generated `.d.ts`.
 
-## Optional engineering skills
-
-The requirements below apply to every contributor. To use the optional
-engineering skills, install the family globally:
-
-```sh
-npx skills add https://github.com/dolphin278/prj-4187-skills/tree/69f7ae999b9250bfc877d694bb1363e85f39107b \
-  --skill craft type-driven-design typescript procedural-design relational-databases \
-  js-performance vm-internals profiling measurement testing concurrency distributed-systems debugging \
-  --global -y
-```
-
-If you previously installed the global `dolphin278-craft` skill, remove it
-after the new installation succeeds:
-
-```sh
-npx skills remove dolphin278-craft --global -y
-```
-
 ## Repo Requirements
 
 - **100% code coverage is required** for branches, statements, functions, and

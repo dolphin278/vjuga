@@ -14,5 +14,3 @@ This file is a Claude compatibility entrypoint for the vjuga repository.
 
 - `.claude/settings.json` and `.claude/settings.local.json` are Claude tool
   settings only.
-- Optional engineering skills for library work and their install command are
-  documented in [CONTRIBUTING-AGENTS.md](./CONTRIBUTING-AGENTS.md).

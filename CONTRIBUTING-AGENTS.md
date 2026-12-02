@@ -27,16 +27,21 @@ When editing this repository, the source of truth is `src/<Module>.ts` (and
 
 ## Optional engineering skills
 
-The requirements below apply to every contributor. If you already use
-`dolphin278-craft` or the split engineering skills, keep your existing
-installation and skip this command.
-
-For a new optional global install, use this compatibility pin to the shared
-engineering guide while the split skills are being validated.
+The requirements below apply to every contributor. To use the optional
+engineering skills, install the family globally:
 
 ```sh
-npx skills add https://github.com/dolphin278/prj-4187-skills/tree/9f427efa66f89949f9735dde365f23992b9769a9 \
-  --skill dolphin278-craft --global -y
+npx skills add https://github.com/dolphin278/prj-4187-skills/tree/69f7ae999b9250bfc877d694bb1363e85f39107b \
+  --skill craft type-driven-design typescript procedural-design relational-databases \
+  js-performance vm-internals profiling measurement testing concurrency distributed-systems debugging \
+  --global -y
+```
+
+If you previously installed the global `dolphin278-craft` skill, remove it
+after the new installation succeeds:
+
+```sh
+npx skills remove dolphin278-craft --global -y
 ```
 
 ## Repo Requirements

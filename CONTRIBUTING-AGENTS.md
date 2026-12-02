@@ -25,19 +25,6 @@ those two files valid for an agent that only has `node_modules/@dolphin278/vjuga
 When editing this repository, the source of truth is `src/<Module>.ts` (and
 `src/schema/<Module>.ts`), not the generated `.d.ts`.
 
-## Optional Skill
-
-If your agent supports skills, `dolphin278-craft` is the preferred supplemental
-skill for this repo. It is optional acceleration only. All load-bearing repo
-requirements are defined in this document and must be followed even when the
-skill is unavailable.
-
-Claude Code install command:
-
-```sh
-npx skills add dolphin278/prj-4187-skills --skill dolphin278-craft -y
-```
-
 ## Repo Requirements
 
 - **100% code coverage is required** for branches, statements, functions, and

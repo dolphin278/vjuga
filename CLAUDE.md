@@ -14,6 +14,3 @@ This file is a Claude compatibility entrypoint for the vjuga repository.
 
 - `.claude/settings.json` and `.claude/settings.local.json` are Claude tool
   settings only.
-- If Claude supports skills in your environment, `dolphin278-craft` is the
-  preferred supplemental skill for this repo. Its install command is documented
-  in [CONTRIBUTING-AGENTS.md](./CONTRIBUTING-AGENTS.md).

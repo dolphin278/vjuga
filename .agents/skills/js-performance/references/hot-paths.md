@@ -414,4 +414,3 @@ a comment that:
 3. Names the specific case where this matters.
 
 The *what* is the code. The comment explains the *why*.
-

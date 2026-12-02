@@ -7,6 +7,8 @@ description: Structure code around explicit data transformations and mutation ow
 
 Trace one real input from arrival to the last observable output. Write down the data, the owner of each mutation, and the condition that can terminate each stage. A server maps a request to a response. A simulation maps state, input and a tick to new state. Start with that operation before assigning modules to nouns.
 
+For a proposed optimization, first compare the candidate and reference outputs over the same inputs, including aliasing, order, duplicates and escaping values. Select procedural execution when an FP preference conflicts with the owner’s standard. Measure the actual pipeline after semantic equivalence holds.
+
 ## Build a pipeline you can inspect
 
 Give each stage an input and an output a reviewer can examine independently. Shape interfaces and free functions fit this design. Keep an abstraction when it owns a real contract such as a queue, a pool or a parser. A chain of forwarding methods makes a failed write harder to localize. An observable test of a proposed boundary is whether an intermediate output lets you distinguish failures on either side.

@@ -91,4 +91,3 @@ console.log(`retained per op: ${((after - before) / N).toFixed(1)} bytes`);
 Any change that increases allocation rate by more than 5% relative to the
 baseline **must** be justified with a comment explaining why the trade-off is
 acceptable.
-

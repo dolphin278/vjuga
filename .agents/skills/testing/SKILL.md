@@ -42,6 +42,8 @@ budget so its hang is identifiable. A production race needs a product fix.
 Increasing timeouts, pinning a random seed or retrying CI cannot establish
 isolation. A captured seed reproduces a failure during diagnosis.
 
+Own each spawned child for the duration of its test. Register teardown before awaiting readiness, stop the child on success, failure or timeout, await its exit, and assert no process or port survives the test. Inject the shared clock through the same startup path used by the real child.
+
 Read [test design](references/test-design.md) for positive controls, misleading
 assertions, production seams and one-clock integration. Apply [runner and
 coverage](references/runner.md) for JS/TS and the mandatory hot/library gate.

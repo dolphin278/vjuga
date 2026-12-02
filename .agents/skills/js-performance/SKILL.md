@@ -1,6 +1,6 @@
 ---
 name: js-performance
-description: Implement or review hot JavaScript and TypeScript loops and reusable library modules. Use for object shapes, allocation, GC, dispatch, typed arrays, initialization cost, and vjuga-style factory APIs when changing the code. Also covers async I/O replacements in scripts and tests.
+description: Implement or review hot JavaScript and TypeScript loops and reusable library modules. Use for constructor shape regressions, polymorphic queue operations, allocation, GC, dispatch, typed arrays, initialization cost, and vjuga-style factory APIs when changing the code. Also covers async I/O replacements in scripts and tests.
 ---
 
 Start with the actual caller, receiver types, sizes, value distribution, lifetime and deployment runtime. A profile showing a top frame or a loop over items/ticks inside a request or job qualifies as hot. Reusable library modules also follow the hot/library standard. A per-request handler by itself does not establish a hotspot.

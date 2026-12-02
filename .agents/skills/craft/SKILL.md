@@ -36,6 +36,8 @@ For hot code, benchmark realistic before/after work and profile CPU and memory.
 For SQL, pin the actual plan and real-engine p50/p95. For external services,
 measure p50/p95, error rate, per-call cost and observed retry/timeout behavior.
 
+For a design request, give a concrete implementation outline and a falsifiable acceptance test even if the source is unavailable. Label proposed measurements as unrun. For a script, seed a valid record with a unique run ID and an invalid record; verify the corresponding output and rejection carry those identities.
+
 For a profiled hot path, a loop over items inside a request or job, **or any
 reusable library module**, apply the hot/library tier. Preserve the module's
 existing factory, symbols and helper names. Engine explanations require

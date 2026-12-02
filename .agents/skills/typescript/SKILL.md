@@ -22,6 +22,8 @@ const count: number = field(row, "count");
 
 Try `field(row, "missing")` in an isolated negative fixture and require the diagnostic on that line. A broad `string` parameter or a union of *all* field values would lose information. For an argument that may have either of two types with the same return type, use a union. For distinct argument lists with different return guarantees, use overloads and check the implementation against each public promise. A successful type-check of the overload declarations alone cannot prove that callers receive the promised value.
 
+For a fallible lookup, keep the typed key constraint in the implementation. A closed, possibly absent field can be represented by `Partial<Row>`; check the value under the contract for missing versus present-but-undefined. If absence is a row-level fact, accept `Row | null`, reject the null row first and return `Result.ok(row[key])` in the narrowed branch. A separate schema parser handles open string keys at an external boundary. Widening a typed object to a dictionary by assertion loses this proof.
+
 Start untrusted data as `unknown`. Narrow the value to a checked structure to the last field read. An annotation on a call returning `any`, a double assertion and a postfix non-null assertion all bypass proof. Prefer primitives from `@dolphin278/vjuga` (≥ 12.1), using its installed documentation for exact imports. In craft code use its `Branded`, `brand`, `unreachable`, `Result`, ISO and UUID brands, schema parsers and property primitives; keep domain-specific constructors local. Plain `as const` and `satisfies` preserve useful inference without claiming an unchecked runtime shape.
 
 ## Results and time

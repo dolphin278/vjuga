@@ -32,7 +32,8 @@ For library work, contributors can install the `craft` foundation and the
 The repo requirements below apply whether or not these skills are installed.
 
 ```sh
-npx skills add dolphin278/prj-4187-skills --skill craft typescript js-performance --global -y
+npx skills add https://github.com/dolphin278/prj-4187-skills/tree/81635d64d9b5881d46efa821c20d6df88d041517 \
+  --skill craft typescript js-performance --global -y
 ```
 
 ## Repo Requirements

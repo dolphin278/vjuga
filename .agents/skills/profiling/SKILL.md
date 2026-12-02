@@ -13,7 +13,7 @@ Pick one affected unit (request, job, batch or frame) and reproduce its distribu
 | Heap grows between collections | Record heap, external, ArrayBuffer and RSS time series with live-set size and workload | Distinguish allocation rate, post-GC retention, native/external growth and allocator fragmentation. Snapshot equivalent lifecycle points on an isolated replica with memory headroom. Compare object counts, dominators, retained size and paths to roots. Find the owner that should release the reference. |
 | CPU time increases with threads | On supported Linux, `perf stat -e cycles,instructions,branches,branch-misses,cache-misses -- <workload>`; inspect available events with `perf list` | Divide by equal completed work. Check multiplexing, topology, frequency, permissions and kernel visibility. Context switches alone cannot identify a lock. Collect blocking/wakeup stacks and lock owner or queue wait. Test reduced contention with fixed work. |
 
-**Collect a profile.** In this skill directory, run the commands below. The bounded fixture makes the same 4.8 million pricing calculations in every mode and checks the result against a closed-form sum. The wait arm sleeps between equal batches. Churn overwrites a 128-slot ring; retain also keeps every eighth record.
+**Collect a profile.** In this skill directory, run the commands below. The [bounded profiling fixture](scripts/profile-orders.mjs) makes the same 4.8 million pricing calculations in every mode and checks the result against a closed-form sum. The wait arm sleeps between equal batches. Churn overwrites a 128-slot ring; retain also keeps every eighth record.
 
 ```sh
 out=$(mktemp -d)

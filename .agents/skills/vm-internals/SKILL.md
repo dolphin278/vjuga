@@ -5,11 +5,11 @@ description: Investigate JavaScript execution through bytecode, inline caches, n
 
 Write a falsifiable prediction first. Example: after warming `lineTotal` on one receiver map, reversing property insertion order should trigger a map-guard exit in compiled code while preserving the numeric result. The control changes values or repeats work with the original map. A guard in a listing establishes that an exit *exists*; a runtime trace establishes that it *fired*. A CPU profile or separate benchmark determines whether it matters.
 
-**Pin the execution substrate.** Record engine and embedder versions, architecture/CPU, flags, source revision, actual callers, and workload phase. Start with the user's normal binary, natural inputs and natural tiering. Diagnostic switches, synchronous compilation, disabled inlining, forced-tier intrinsics, and debug builds can all change the result. Mark them and repeat the workload with normal settings before reporting a production effect. Prefer the target build's option inventory and source to a remembered flag or an integer tier bitmask.
+**Pin the execution substrate.** Record engine and embedder versions, architecture/CPU, flags, source revision, actual callers, and workload phase. Start with the user's normal binary, natural inputs and natural tiering. Diagnostic switches, synchronous compilation, disabled inlining, forced-tier intrinsics, and debug builds can all change the result. Mark them and repeat the workload with normal settings before reporting a production effect. Before collecting evidence, list options on the deployed binary (Node: `node --v8-options` plus `node --help` for embedder flags). Verify each selected switch there; save uninstrumented native measurements separately for each claimed target. A fast-properties bit distinguishes storage modes; two fast objects can still have different maps.
 
 ### Follow one operation through V8
 
-Run from the skill directory. Each command starts a fresh isolate. Preserve stdout and stderr together. The final command writes compiler side files in the scratch directory.
+The [shape-change fixture](scripts/order-total.mjs), [mutable-field fixture](scripts/mutable-field.mjs) and [JSC fixture](scripts/jsc-orders.js) ship with this skill. Run from its installation directory. Each command starts a fresh isolate. Preserve stdout and stderr together. The final command writes compiler side files in the scratch directory.
 
 ```sh
 fixture="$PWD/scripts/order-total.mjs"

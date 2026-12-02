@@ -104,9 +104,8 @@ https://github.com/thlorenz/v8-perf
 - **V8 GitHub mirror**: https://github.com/v8/v8
 - **V8 source browser** (Chromium Code Search):
   https://source.chromium.org/chromium/chromium/src/+/main:v8/
-- **V8 bug tracker**: https://bugs.chromium.org/p/v8/issues/list
-- **WebKit/JSC source**: https://github.com/nicolo-ribaudo/WebKit (WebKit mirror),
-  or browse at https://github.com/nicolo-ribaudo/jsc (JSC standalone)
+- **V8 bug tracker**: https://issues.chromium.org (V8 moved there from Monorail; see v8.dev/docs)
+- **WebKit/JSC source**: https://github.com/WebKit/WebKit (`Source/JavaScriptCore`)
 - **SpiderMonkey source**: part of mozilla-central, browsable at
   https://searchfox.org/mozilla-central/source/js/src
 
@@ -145,7 +144,7 @@ optimized for:
 ## 7. Practical V8 Profiling Reference
 
 - **V8 flags for profiling**: use d8 shell with `--trace-opt`, `--trace-deopt`,
-  `--print-bytecode`, `--print-opt-code`, `--trace-ic`
+  `--print-bytecode`, `--print-opt-code`, `--log-ic`
 - **V8 docs on profiling**: https://v8.dev/docs/profile
 - **Node.js --prof flag**: generates v8.log for tick processing
 
@@ -193,13 +192,14 @@ production-grade Node.js code. Study their source for transferable patterns.
     `stringify` function at initialization time, 2–3× faster than
     `JSON.stringify` for small payloads
 - **secure-json-parse**: https://github.com/fastify/secure-json-parse
-  - Prototype-pollution prevention: strips `__proto__` and `constructor`
-    keys during JSON parsing (OWASP threat)
+  - Prototype-pollution prevention: throws on `__proto__` / `constructor`
+    keys by default (`protoAction` / `constructorAction: 'error'`); `'remove'`
+    strips them (OWASP threat)
 
 ### Routing & Data Structures
 
 - **find-my-way** (radix tree router): https://github.com/delvedor/find-my-way
-  - Compact prefix trie for O(log n) string-key lookup, used by Fastify
+  - Compact prefix (radix) trie: lookup is O(path length), independent of route count, used by Fastify
     for route matching
 
 ### HTTP & Networking
@@ -230,3 +230,6 @@ production-grade Node.js code. Study their source for transferable patterns.
   - Pre-initialization optimization (schema compilation at startup),
     minimal call-stack depth, plugin-based encapsulation, schema-first
     validation
+
+---
+

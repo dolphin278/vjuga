@@ -1,10 +1,96 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
-    "dolphin278-craft": {
+    "concurrency": {
       "source": "dolphin278/prj-4187-skills",
       "sourceType": "github",
-      "computedHash": "21b5d9382a8bbfc27f4e6ae27e0c61ca97b76502c48595b0110fb67553071029"
+      "skillPath": "skills/concurrency/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "0b642f9da2c7d6193a9c7df89133c874a2520cea3d1b536f75a00d615181f4dd"
+    },
+    "craft": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/craft/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "5333b61a69b918a74759f3ade1b81afa0447d2315cc475ef5d359c98e8f405c7"
+    },
+    "debugging": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/debugging/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "cd6ac0087b08e943745469b14fe972c8762e521fbb86ef5809e5c3cce9b64832"
+    },
+    "distributed-systems": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/distributed-systems/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "21b606173932a0d24914d3b2fb4458b7297556be0bd432b94f0c314edefce925"
+    },
+    "js-performance": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/js-performance/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "52748b0a8bdd1410de560201e3ef10936efe94bfe4044655b99fb71c3803fca1"
+    },
+    "measurement": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/measurement/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "f05f21b14855586ac2687ea9f5c447fe52885ec3bc099390d26b137c86aa1dfe"
+    },
+    "procedural-design": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/procedural-design/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "775555e6216b4c02efabae9c6c84221b11c7dafdf65937c779bda6313de15688"
+    },
+    "profiling": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/profiling/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "c641cef6cfbfdcddb5cd902e651f9214565b33bc39a712ad2a97b5477c45b09a"
+    },
+    "relational-databases": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/relational-databases/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "5c7f998ee419173a804214de2188fb8f43667df7203bfc86516ec831d2c306ab"
+    },
+    "testing": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "24b2e3a88d2829cd6df09683606556881c65dfae4ce9e59a1bcbe6ccb42f8ccf"
+    },
+    "type-driven-design": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/type-driven-design/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "59ce43d0b426a3df53984760d65eb4bfcaf12775773ee7c57d983a22a4c07543"
+    },
+    "typescript": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/typescript/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "d57f71b4ed70e0ab37d6de95458d921746784d0482fbe7cff8c0aef48897fdd8"
+    },
+    "vm-internals": {
+      "source": "dolphin278/prj-4187-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vm-internals/SKILL.md",
+      "commit": "933f78f14ad7cc9288ed6ae7beabf2dd838a2ce1",
+      "computedHash": "9cc3ecc2ecba50a45fe7b48b67667a1da91fbcc3b0f0193a5b89b243bb5bbc0e"
     }
   }
 }

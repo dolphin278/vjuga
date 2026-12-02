@@ -25,17 +25,19 @@ those two files valid for an agent that only has `node_modules/@dolphin278/vjuga
 When editing this repository, the source of truth is `src/<Module>.ts` (and
 `src/schema/<Module>.ts`), not the generated `.d.ts`.
 
-## Optional Skill
+## Optional engineering skills
 
-If your agent supports skills, `dolphin278-craft` is the preferred supplemental
-skill for this repo. It is optional acceleration only. All load-bearing repo
-requirements are defined in this document and must be followed even when the
-skill is unavailable.
+Start with [craft](.agents/skills/craft/SKILL.md) for the engineering standard.
+Its routing table identifies the specialist for the change. For example,
+`js-performance` covers a hot library loop, `profiling` locates its CPU cost,
+and `vm-internals` explains the engine artifacts. The requirements below
+apply to every contributor, including agents without skill support.
 
-Claude Code install command:
+The repository includes the skills under `.agents/skills/` with Claude Code
+links under `.claude/skills/`. To restore the versions in `skills-lock.json`:
 
 ```sh
-npx skills add dolphin278/prj-4187-skills --skill dolphin278-craft -y
+npx skills@1.10.0 install --frozen-lockfile
 ```
 
 ## Repo Requirements

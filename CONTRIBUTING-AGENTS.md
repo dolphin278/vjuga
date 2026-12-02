@@ -27,17 +27,12 @@ When editing this repository, the source of truth is `src/<Module>.ts` (and
 
 ## Optional engineering skills
 
-Start with [craft](.agents/skills/craft/SKILL.md) for the engineering standard.
-Its routing table identifies the specialist for the change. For example,
-`js-performance` covers a hot library loop, `profiling` locates its CPU cost,
-and `vm-internals` explains the engine artifacts. The requirements below
-apply to every contributor, including agents without skill support.
-
-The repository includes the skills under `.agents/skills/` with Claude Code
-links under `.claude/skills/`. To restore the versions in `skills-lock.json`:
+For library work, contributors can install the `craft` foundation and the
+`typescript` and `js-performance` specialists from the shared skills repository.
+The repo requirements below apply whether or not these skills are installed.
 
 ```sh
-npx skills@1.10.0 install --frozen-lockfile
+npx skills add dolphin278/prj-4187-skills --skill craft typescript js-performance --global -y
 ```
 
 ## Repo Requirements

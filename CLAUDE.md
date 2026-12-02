@@ -14,6 +14,5 @@ This file is a Claude compatibility entrypoint for the vjuga repository.
 
 - `.claude/settings.json` and `.claude/settings.local.json` are Claude tool
   settings only.
-- Claude Code discovers the engineering skills in `.claude/skills/`. Start with
-  `craft`; the restore command is in
-  [CONTRIBUTING-AGENTS.md](./CONTRIBUTING-AGENTS.md).
+- Optional engineering skills for library work and their install command are
+  documented in [CONTRIBUTING-AGENTS.md](./CONTRIBUTING-AGENTS.md).

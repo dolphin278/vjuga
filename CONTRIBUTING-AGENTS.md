@@ -27,12 +27,16 @@ When editing this repository, the source of truth is `src/<Module>.ts` (and
 
 ## Optional engineering skills
 
-For library work, contributors can install the `craft` foundation and the
-`typescript` and `js-performance` specialists from the shared skills repository.
-The repo requirements below apply whether or not these skills are installed.
+The requirements below apply to every contributor. If you already use
+`dolphin278-craft` or the split engineering skills, keep your existing
+installation and skip this command.
+
+For a new optional global install, use this compatibility pin to the shared
+engineering guide while the split skills are being validated.
 
 ```sh
-npx skills add dolphin278/prj-4187-skills --skill craft typescript js-performance --global -y
+npx skills add https://github.com/dolphin278/prj-4187-skills/tree/9f427efa66f89949f9735dde365f23992b9769a9 \
+  --skill dolphin278-craft --global -y
 ```
 
 ## Repo Requirements

@@ -113,12 +113,10 @@ export function pop<T>(queue: Queue<T>): T | undefined {
 }
 
 // Array methods are called on `list` directly, not via
-// `Array.prototype.x.call(list, ...)`: scriptc 0.4.4 builds the latter, then
-// `copyWithin.call` and `fill.call` throw at runtime ("Array.prototype method
-// is not supported yet"; `slice.call` happens to work), see
-// https://github.com/vercel-labs/scriptc/issues/2142.
-// `list.length = list.length >>> 1` instead of `>>>=`: scriptc 0.4.4 refuses
-// compound assignment to `length` (SC1090, missing lowering, no issue).
+// `Array.prototype.x.call(list, ...)`: scriptc 0.4.4 threw on `copyWithin.call`
+// and `fill.call` (https://github.com/vercel-labs/scriptc/issues/2142, repro
+// passes on 0.4.8+), and 0.4.14 still throws on this holey list ("checked array
+// mutation over holes is not supported yet", SC2020, unfiled).
 function tryToShrinkList<T>(queue: Queue<T>): void {
   const list = queue[kList];
   const len = list.length;
@@ -139,7 +137,7 @@ function tryToShrinkList<T>(queue: Queue<T>): void {
     queue[kTail] = count;
     queue[kHead] = 0;
     queue[kCapacityMask] = (queue[kCapacityMask] >> 1) | 1;
-    list.length = list.length >>> 1;
+    list.length >>>= 1;
     list.fill(void 0, count, list.length);
   }
 }
